@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Med Center - Cadastro de Pacientes </title>
+    <link rel="stylesheet" href="/front-and/css/pages/cadastro-pacientes.css">
+</head>
+<body>
+
+    <div class="container-pagina">
+
+        <div class="painel-lateral">
+            <div class="conteudo-lateral">
+                <div class="logo-marca">
+                    <i class="fa-solid fa-heart-pulse"></i> MED CENTER
+                </div>
+
+                <div class="texto-destaque">
+                    <h1>Cuidados e Gestão Sáude</h1>
+                    <p>Cadastre os pacientes no sistema para agilizar os atendimentos médicos e o histórico clínico com segurança.</p>
+                </div>
+
+                <div class="cartao-depoimento">
+                    <p>"A agilidade no cadastro de pacientes transformou a rotina da nossa clínica."</p>
+                      <div class="autor-depoimento">
+                        <strong>Portal Med Center</strong>
+                        <small>Sistema Hospitalar</small>
+                      </div>
+                </div>
+            </div>
+         </div>
+
+
+         <div class="painel-formulario">
+            
+            <div class="cabecalho-form">
+                <h2>Cadastrar Novo Paciente</h2>
+                <p>Preencha as Informações do pacientes abaixo</p>
+                <input type="text" id="nome" placeholder="Ex: Maria da Silva" required>
+            </div>
+
+
+            <form id="formulario-paciente" class="formulario-cadastro">
+
+           
+
+            <div class="grupo-input">
+                <label for="nome">Nome Completo</label>
+                <input type="text" id="nome" placeholder="Ex: Maria da Silva" required>
+            </div>
+
+            <div class="linha-dupla">
+                <div class="grupo-input">
+                    <label for="dade">Data de Nascimento</label>
+                    <input type="date" id="idade" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="Telefone">Telefone</label>
+                    <input type="text" id="telefone" placeholder="(21) 99999-9999" required>
+                </div>
+            </div>
+
+            <div class="grupo-input">
+                <label for="email">E-mail</label>
+                <input type="email"  id="email" placeholder="paciente@exemplo.com" required>
+            </div>
+
+            <!-- Seção de Endereço com Busca Automática por CEP -->
+
+            <div class="linha-dupla">
+                <div class="grupo-input">
+                    <label for="cep">Cep</label>
+                    <input type="text" id="cep" placeholder="00000-000" maxlength="9" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="nacionalidade">Nacionalidade</label>
+                    <input type="text" id="nacionalidade" placeholder="Brasileira" value="Brasileira" required>
+                </div>
+            </div>
+
+            <div class="grupo-input">
+                <label for="rua">Rua / Logradouro</label>
+                <input type="text" id="rua" required>
+            </div>
+
+            <div class="linha-dupla">
+                <div class="grupo-input">
+                    <label for="municipio">Municipio</label>
+                    <input type="text" id="municipio" required>
+                </div>
+                <div class="grupo-input">
+                    <label for="estadi">Estado (UF)</label>
+                    <input type="text" id="estado" placeholder="RJ" maxlength="2" required >
+                </div>
+            </div>
+
+
+            <button class="botao-cadastrar" id="btn-salvar">
+                Salvar Cadastro Paciente
+            </button>
+
+
+             </form>
+         </div>
+    </div>
+
+    <script src="/front-and/js/cadastro-pacientes.js"></script>
+    
+</body>
+</html>

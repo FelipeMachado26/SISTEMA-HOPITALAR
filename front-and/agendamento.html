@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGENDAMENTO</title>
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- CDN da biblioteca Axios para comunicação HTTP com o Back-End -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+
+    <!-- Topbar -->
+     <header class="barra-superior">
+        <div class="area-logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"></svg>
+            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                  <span>Agendamento Online</span>
+        </div>
+     </header>
+
+     <main class="container-principal">
+        <!-- PASSO 1: SELEÇÃO DE ESPECIALIDADE -->
+
+        <section id="secao-especialidades" class="etapa-visualizacao ativa">
+            <h1 class="titulo-pagina">SELECIONE SUA ESPECIALIDADE</h1>
+
+            <div class="grade-especialidades">
+                
+                <div class="cartao-especialidade" data-especialidade="Cardiologia">
+                    <div class="icone-cartao">🫀</div>
+                    <h3>Cardiologista</h3>
+                </div>
+
+                <div class="cartao-especialidade" data-especialidade="Dermatologia">
+                    <div class="icone-cartao">🧠</div>
+                    <h3>Dermatologia</h3>
+                </div>
+
+                <div class="cartao-especialidade" data-especialidade="Endocrinologia">
+                    <div class="icone-cartao">🩺</div>
+                    <h3>Endocrinologia</h3>
+                </div>
+
+                <div class="cartao-especialidade" data-especialidade="Gastroenterologia">
+                    <div class="icone-cartao">🫁</div>
+                    <h3>Gastroenterologia</h3>
+                </div>
+
+                <div class="cartao-especialidade" data-especialidade="Neurologia">
+                    <div class="icone-cartao">🧠</div>
+                    <h3>Neurologia</h3>
+                </div>
+
+                <div class="cartao-especialidade" data-especialidade="Oftalmologia">
+                    <div class="icone-cartao">👁️</div>
+                    <h3>Oftalmologia</h3>
+                </div>
+
+                <div class="cartao-especialidade" data-especialidade="Ortopedia">
+                    <div class="icone-cartao">🦴</div>
+                    <h3>Ortopedia</h3>
+                </div>
+
+                <div class="cartao-especialidade" data-especialidade="Pediatra">
+                    <div class="icone-cartao">👶</div>
+                    <h3>Pediatra</h3>
+                </div>
+
+                <div class="cartao-especialidade" data-especialidade="Pneumologia">
+                    <div class="icone-cartao">🫁</div>
+                    <h3>Pneumologia</h3>
+                </div>
+
+                <div class="cartao-especialidade" data-especialidade="Psiquiatria">
+                    <div class="icone-cartao">👤</div>
+                    <h3>Psiquiatria</h3>
+                </div>
+
+                <div class="cartao-especialidade" data-especialidade="Reumatologia">
+                    <div class="icone-cartao">🧬</div>
+                    <h3>Reumatologia</h3>
+                </div>
+
+                <div class="cartao-especialidade" data-especialidade="Urologia">
+                    <div class="icone-cartao">🩺</div>
+                    <h3>Urologia</h3>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PASSO 2: AGENDA DO MÉDICO E HORÁRIOS -->
+
+        <section id="secao-agenda" class="estapa-visualizacao">
+            <h1 class="titulo-pagina" id="titulo-cabecalho-agenda">AGENDA DE CARDIOLOGIA - DR RODRIGO</h1>
+
+            <nav class="caminho-navegacao">
+                <a href="#" id="botao-voltar-inicio">Inicio</a> &gt;
+                <span>Especialidade</span>&gt;
+                <span id="caminho-especialidade">Cardiologia</span>
+                <strong id="caminho-medico">Dr. Rodrigo</strong>
+            </nav>
+
+        <div class="layout-agenda">
+
+         
+            <div class="cartao-perfil-medico">
+                <!-- Coluna 1: Perfil do Médico & Legenda -->
+                <img src=https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=300&auto=format&fit=crop&q=80" alt="Dr. Rodrigo Silva" class="foto-medico" alt="">
+                <h3>Dr Rodrigo Silva</h3>
+                <p class="medico-especialidade">Cardiologista</p>
+                <p class="medico-crm">Crm 9912823</p>
+
+                <div class="legenda-status">
+                    <div class="item-legenda"><span class="ponto-indicador disponivel"></span>Livre</div>
+                    <div class="item-legenda"><span class="ponto-indicador ocupado"></span>Ocupado</div>
+                    <div class="item-legenda"><span class="ponto-indicador selecionado"></span>Selecionado</div>
+                </div>            
+            </div>
+
+            <!-- Coluna 2: Calendário Interativo -->
+             <div class="cartao-calendario">
+                <div class="cabecalho-calendario">
+                    <button class="nav-calendario" id="mes-anterior" >&lt;</button>
+                    <span class="titulo-mes-calendario">agosto 2026</span>
+                    <button class="nav-calendario" id="mes-proximo" >&gt;</button>
+                </div>
+
+                <div class="dias-semana-calendario">
+                    <span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span>
+                </div>
+                
+                <div class="grade-dias-calendario" id="container-dias-calendario">
+                    <!-- Os dias do mês são gerados dinamicamente via JavaScript -->
+                </div>
+             </div>
+
+             <!-- Coluna 3: Horários Disponíveis -->
+
+             <div class="cartao-horarios">
+                <div class="grupo-horario">
+                    <spa class="rotulo-grupo">Manhã</spa>
+
+                    <div class="item-horario disponivel">
+                        <span class="texto-horario">08:00</span>
+                        <span class="texto-status">Livre</span>
+                        <button class="botao-acao" disabled >Disponivel</button>
+                    </div>
+
+                    <div class="item-horario ocupado" >
+                        <span class="texto-horario">08:30</span>
+                        <span class="texto-status">Ocupado</span>
+                        <button class="botao-acao">Agendar</button>
+                    </div>
+
+                    <div class="item-horario disponivel ">
+                        <span class="texto-horario">09:00</span>
+                        <span class="texto-status">Livre</span>
+                        <button class="botao-acao">Agendar</button>
+                    </div>
+                </div>
+
+                <div class="grupo-horario">
+                    <span class="rotulo-grupo">Tarde</span>
+
+                    <div class="item-horario disponivel">
+                        <span class="texto-horario">14:00</span>
+                        <span class="texto-status">Livre</span>
+                        <button class="botao-acao">Agendar</button>
+                    </div>
+
+                    <div class="item-horario disponivel">
+                        <span class="texto-horario">14:30</span>
+                        <span class="texto-status">Livre</span>
+                        <button class="botao-acao">Agendar</button>
+                    </div>
+
+                    <div class="item-horario ocupado">
+                        <span class="texto-horario"> 15:00 </span>
+                        <span class="texto-status">Ocupado</span>
+                        <button class="botao-acao" disabled>Indisponível</button>
+                    </div>
+
+                    <div class="item-horario disponivel">
+                        <span class="texto-horario">15:30</span>
+                        <span class="texto-status">Livre</span>
+                        <button class="botao-acao">Agendar</button>
+                    </div>
+                </div>
+             </div>
+              
+        </div>
+
+    </section>
+</main>
+<script src="./js/agendamento.js"> </script>
+    
+</body>
+</html>

@@ -1,0 +1,243 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e0f2fe 0%, #f8fafc 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.conteiner-painel {
+  width: 100%;
+  max-width: 1100px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  border-radius: 28px;
+  box-shadow: 0 20px 40px rgba(2, 132, 199, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  padding: 36px;
+}
+
+/* CABEÇALHO SUPERIOR */
+.cabecalho-empresa {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 20px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.logo-titulo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icone-logo {
+  background-color: #0284c7;
+  color: #ffffff;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 10px rgba(2, 132, 199, 0.3);
+}
+
+.texto-logo {
+  display: flex;
+  flex-direction: column;
+}
+
+.nome-empresa {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #0284c7;
+  letter-spacing: 0.5px;
+}
+
+.texto-logo small {
+  font-size: 0.7rem;
+  color: #64748b;
+}
+
+.titulo-central h1 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #1e293b;
+  letter-spacing: 0.5px;
+}
+
+.acoes-topo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.perfil-usuario {
+  width: 38px;
+  height: 38px;
+  background-color: #f1f5f9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0284c7;
+  font-size: 1rem;
+}
+
+.botao-sair {
+  background: #fef2f2;
+  border: 1px solid #fee2e2;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #dc2626;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.botao-sair:hover {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+/* GRADE DE OPÇÕES / CARTÕES MODERNOS */
+.grade-opcoes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.cartao-opcao {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 32px;
+  text-decoration: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+  position: relative;
+  overflow: hidden;
+}
+
+.conteudo-cartao {
+  max-width: 65%;
+}
+
+.cartao-opcao h2 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 8px;
+  letter-spacing: 0.3px;
+}
+
+.cartao-opcao p {
+  font-size: 0.82rem;
+  color: #64748b;
+  line-height: 1.4;
+}
+
+.ilustracao-cartao {
+  position: relative;
+  width: 75px;
+  height: 75px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.2rem;
+  transition: transform 0.3s ease;
+}
+
+/* Cores e Identidade Visual por Cartão */
+.cartao-agendamento {
+  background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+  border-color: #bbf7d0;
+}
+.cartao-agendamento .ilustracao-cartao {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.cartao-pacientes {
+  background: linear-gradient(135deg, #fffbeb 0%, #ffffff 100%);
+  border-color: #fde68a;
+}
+.cartao-pacientes .ilustracao-cartao {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.cartao-medicos {
+  background: linear-gradient(135deg, #f0f9ff 0%, #ffffff 100%);
+  border-color: #bae6fd;
+}
+.cartao-medicos .ilustracao-cartao {
+  background: #e0f2fe;
+  color: #0284c7;
+}
+
+.cartao-usuarios {
+  background: linear-gradient(135deg, #f5f3ff 0%, #ffffff 100%);
+  border-color: #ddd6fe;
+}
+.cartao-usuarios .ilustracao-cartao {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+/* Efeitos Hover Sofisticados */
+.cartao-opcao:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(2, 132, 199, 0.12);
+  border-color: #0284c7;
+}
+
+.cartao-opcao:hover .ilustracao-cartao {
+  transform: scale(1.08) rotate(3deg);
+}
+
+.sub-icone {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  font-size: 0.95rem;
+  background: #ffffff;
+  padding: 4px;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 850px) {
+  .cabecalho-empresa {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+  .grade-opcoes {
+    grid-template-columns: 1fr;
+  }
+}

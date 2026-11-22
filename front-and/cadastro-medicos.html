@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/pages/cadastros.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+
+    <title>Cadastros e listagem de medicos</title>
+</head>
+<body>
+    <section id="section medicos" class="app-saction"> 
+       
+           <div class="section-header">
+              <h2>Modulo de Médicos</h2>
+              <p>Cadastre novos medicos</p>
+           </div>
+
+     <div class="form-card">
+           
+            <h3><i class="fa-solid fa-userplus"></i> Novo Cadastro </h3>
+        <form id="form-medico" classform-medico="med-form">
+           
+           
+            <div class="from-group">
+               <label for="medico-nome">Nome Completo</label> 
+                <input type="text" id="medico-nome" placeholder="Digite Nome Completo" required>    
+            </div>
+
+            <div class="from-group">
+                <label for="medico-especialidade">Especialidade Médica</label>    
+                <select  id="medico-especialidade" required>
+                    <option value="">Selecione a Especialidade</option>
+                    <option value="Cardiologia">Cardiologia</option>
+                    <option value="Pediatra">Pediatra</option>
+                    <option value="Ortopedia">Ortopedia</option>
+                    <option value="Ginecologia">Ginecologia</option>
+                    <option value="Dermatologia">Dermatologia</option>
+                    <option value="Clinica Medica">Clinica Médica</option>
+                </select>
+            </div>
+
+          <div class="from-group">
+            <label for="medico-crm">CRM</label>
+            <input type="text" id="medico-crm" placeholder="Digite CRM" required >
+          </div> 
+          
+          <button type="submit" class="btn-primary" id="btn-cadastrar-medico">
+            <i class="fa-solid fa-floppy-disk"></i> Salvar Medico
+          </button>
+        </form>    
+    </div>
+
+            <div class="table-card">
+                <h3><i class="fa-solid fa-list-check"></i>Medicos Ativos</h3>
+               <div class="table-responsive">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Especialidade</th>
+                            <th>CRM</th>
+                            <th style="width: 100px; text-align: center;">Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabela-medicos-corpo">
+                        <tr>
+                            <td colspan="4" class="text-center"> Carregando médicos....</td>
+                        </tr>
+                    </tbody>
+                </table>
+               </div> 
+            </div>
+   </section>
+
+
+ <!-- Cole logo antes do </body> -->
+  
+  <!-- 1. Biblioteca do Axios (O Garçom original) -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+  <!-- 2. Seu arquivo de API (A configuração do Axios) -->
+  <script src="js/api.js"></script>
+
+  <!-- 3. Seu código principal (Onde faz o GET e preenche a tabela) -->
+  <script src="js/index.js"></script>
+
+</body>
+</html>

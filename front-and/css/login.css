@@ -1,0 +1,286 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f5f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height:100vh;
+    padding: 20px;
+}
+
+/* CONTEINER PRINCIPAL DO CARTÃO */
+.cartao-container{
+    width: 100%;
+    max-width: 1606px;
+    height: 980px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.80);
+    display: flex;
+    overflow: hidden;
+    border: 1px solid #e0e0e0;
+}
+
+/* PAINEL ESQUERDO (IMAGEM DA LAGOA) */
+.painel-esquerdo{
+    flex: 1;
+    background-image: url('https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5f?w=800&auto=format&fit=crop&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+   align-items: center;
+   justify-content: center;
+   padding: 20px;
+   position: relative; 
+}
+
+/* BANNER CENTRALIZADO NA IMAGEM */
+.banner-informativo{
+    background-color: #ffffff;
+    padding: 24px 32px;
+    border-radius: 4px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 320px;
+    width: 100px;
+}
+
+.titulo-banner{
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #555555;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+}
+
+.subtitulo-banner{
+    font-size: 0.85rem;
+    color: #777777;
+}
+
+.painel-direito{
+    flex: 1;
+    background-color: #f9f9fb;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+.cartao-login{
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 36px 32px ;
+    box-shadow: 0 10 30px rgba(0,0,0,0.5);
+    border: 1px solid #eef2f5;
+    text-align: center;    
+}
+
+.cabecalho-logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.icone-marca{
+    color: #0284c7;
+    font-size: 1.8rem;
+}
+
+.nome-marca{
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #0284c7;
+    letter-spacing: 0.5px;
+}
+
+.secao-boas-vindas{
+    margin-bottom: 24px;
+}
+
+.titulo-boas-vindas{
+    font-size: 1.4rem;
+    color: #1e293b;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.subtitulo-boas-vindas{
+    font-size: 0.88rem;
+    color: #64748b;
+}
+
+.secao-acesso-rapido{
+    margin-bottom: 24px;
+}
+
+.rotulo-acesso-rapido{
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #f59e0b;
+    letter-spacing: 0.5px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.grade-atalhos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12;
+}
+
+.cartao-atalho{
+    background-color: #f8fafc;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 12px 10px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+}
+
+.cartao-atalho:hover, .cartao-atalho.ativo{
+    border-color: #0284c7;
+    background-color: #f0f9ff;
+}
+
+.icone-atalho{
+    font-size: 1.1rem;
+    color: #0284c7;
+}
+
+.info-atalho strong{
+    display: block;
+    font-size: 0.8rem;
+    color: #1e293b;
+}
+
+.info-atalho small{
+    display: block;
+    font-size: 0.65rem;
+    color: #94a3b8;
+}
+
+/* DIVISOR */
+
+.divisor-fomulario{
+    position: relative;
+    text-align: center;
+    margin: 20px 0 ;
+}
+
+.divisor-fomulario::before{
+    content: "";
+    position: absolute;
+    top: 50%;
+    left:0;
+    width: 100%;
+    height: 1px;
+    background-color: #e2e8f0;
+    z-index: 1;
+}
+
+.divisor-fomulario span{
+    position: relative;
+    z-index: 2;
+    background-color: #ffffff;
+    padding: 0 12px;
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: #94a3b8;
+    letter-spacing: 0.5px;
+}
+
+
+/* FORMULÁRIO */
+
+.formulario-acesso{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: left;
+}
+
+.grupo-entrada{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.rotulo-entrada{
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+.campo-texto{
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.campo-texto:focus{
+    border-color: #0284c7;
+    box-shadow: 0 0 0 3px rgba(2, 132 , 199, 0.1);
+}
+
+.campo-texto::placeholder{
+    columns: #cbd5e1;
+}
+
+/* BOTÃO ENTRAR */
+
+.botao-entrar{
+    margin-top: 8px;
+    width: 100%;
+    padding: 14px;
+    background-color: #0284c7;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: backgound-color 0.2s ease;
+    box-shadow:  0 4px 12px rgba(2,132,199,0.25);
+}
+
+.botao-entrar:hover{
+    background-color: #0369a1;
+}
+
+/* RODAPÉ */
+
+.rodape-login{
+    margin-top: 24px;
+    font-size: 0.82rem;
+    color: #64748b;
+}
+
+.link-regitro{
+    color: #d97706;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.link-regitro:hover{
+    text-decoration: underline;
+
+}
+
+
+

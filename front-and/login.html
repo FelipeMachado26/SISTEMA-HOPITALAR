@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/login.css">
+    <title>Med Center - Login</title>
+</head>
+<body>
+    <div class="cartao-container">
+
+        <div class="painel-esquerdo">
+            <!-- <div class="banner-informativo">
+               <h1 class="titulo-banner">AGENDAMENTO ONLINE</h1>
+                <p class="subtitulo-banner">Lgoa Rodrigo de Freitas</p>
+            </div>-->
+        </div>
+
+       <div class="painel-direito">
+
+        <div class="cartao-login">
+            <!-- Marca / Logo Med Center -->
+              <header class="cabecalho-logo">
+                <div class="icone-marca">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                <h1 class="nome-marca">MED CENTER</h1>
+            </header>
+
+            <div class="secao-boas-vindas">
+                <h2 class="titulo-boas-vindas">Acesse sua conta</h2>
+                <p class="subtitulo-boas-vindas">Bem-vindo ao Portal Med Center</p>
+            </div>
+
+            <!-- Atalhos de Acesso Rápido para Demo -->
+             <div class="secao-acesso-rapido">
+                <span class="rotulo-acesso-rapido">SELECIONE O PERFIL DE ACESSO </span>
+                <div class="grade-atalhos">
+
+                   <!--  Botão 1: Usuário Empresa  -->
+
+                    <button type="button" class="cartao-atalho" id="opcao-empresa" data-perfil="empresa">
+                        <i class="fa-solid fa-building icone-atalho"></i>
+                        <div class="info-atalho">
+                            <strong>Usuário Emnpresa</strong>
+                            <small>empresa@medcenter.com</small>
+                        </div>
+                    </button>
+
+                    <!--  Botão 1: Usuário Medico  -->
+                    <button  type="button"  class="cartao-atalho" id="opcao-medico" data-perfil="medico">
+                        <i class="fa-solid fa-user-doctor icone-atalho"></i>
+                        <div class="info-atalho">
+                            <strong>Usúario Medico</strong>
+                            <small>medico@medcenter.com</small>
+                        </div>
+                    </button>
+
+
+                </div>
+             </div>
+              
+
+             <!-- Divisor Visual -->                
+
+
+              <div class="divisor-fomulario">
+                <span>ENTRE COM SUAS CREDENCIAIS</span>
+              </div>
+
+              <!-- Formulário de Login -->
+              <form id="formulario-login" class="formulario-acesso">
+
+                <div class="grupo-entrada">
+                    <label for="campo-email" class="rotulo-entrada"> Endereço de e-mail</label>
+                    <input 
+                    type="email"
+                    id="campo-email"
+                    class="campo-texto"
+                    placeholder="seuemail@exemplo.com"
+                    require
+                    >
+                </div>
+
+                <div class="grupo-entrada">
+                    <label for="campo-senha" class="rotulo-entrada">Senha</label>
+                    <input 
+                    type="password"
+                    id="campo-senha"
+                    class="campo-texto"
+                    placeholder="••••••••"
+                    require
+                    >
+                </div>
+
+                <button type="submit" class="botao-entrar" id="botao-submeter">
+                    Entrar
+                </button>
+              </form>
+
+              <footer class="rodape-login">
+                <p>Não tem conta? <a href="./cadastro-sistema.html" id="link-registro" class="link-regitro">Registre-se agora</a> </p>
+              </footer>
+
+        </div>
+        </div>
+    </div>
+
+    <script src="/front-and/js/login.js"></script>
+</body>
+</html>

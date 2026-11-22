@@ -1,0 +1,125 @@
+@import url(../global.css);
+@import url(../reset.css);
+
+
+.section-header h2 {
+    font-size: 24px;
+    color:  #1a2e40;
+    margin-bottom: 5px;
+ }
+ .section-header p{
+    color: #718096 ;
+    font-size: 14px;
+}
+
+.form-card, .table-card{
+   background-color: #fff;
+   border-radius: 12px;
+   padding: 25px;
+   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+   margin-bottom: 30px;
+   border: 1px solid #e2e8f0;
+}
+
+.med-form{
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+   gap: 20px; 
+   align-items: flex-end;
+}
+
+.from-group{
+   display: flex;
+   flex-direction: column;
+   gap: 8px;
+}
+
+.from-group label {
+   font-size: 13px;
+   font-weight: 600;
+   color: #4a5568; ;
+}
+
+.from-group input , .from-group select{
+   padding: 12px;
+   border: 1px solid #cbd5e1;
+   border-radius:8px ;
+   font-size: 14px;
+   background-color: #fff;
+   outline: none;
+   transition: all 0.3s ease;
+} 
+
+.from-group input:focus, .from-group select:focus {
+   border-color: #00b4d8;
+   background-color: #fff;
+   box-shadow: 0 0 0 3px rgba(0, 180, 216, 0.15);
+}
+
+.btn-primary{
+   background-color: #0077b6;
+   color: #fff;
+   border: none;
+   border-radius: 8px ;
+   padding: 12px 20px ;
+   font-size: 14px;
+   font-weight: 600;
+   cursor: pointer;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 8px;
+   height: 46px;
+}
+
+.btn-primary:hover {
+   background-color: #005f92;
+}
+
+.data-table{
+   width: 100%;
+   border-collapse: collapse;
+}
+
+.data-table th{
+background-color: #f8fafc;
+padding: 15px;
+border-bottom: 2px solid #e2e8f0;
+font-size: 13px;
+font-weight: 600;
+padding: 15px;
+border-bottom: 2px solid #e2e8f0;
+}
+
+.data-table td {
+
+   padding: 15px;
+   font-size: 14px;
+   color: #2d3748;
+   border-bottom: 1px solid #edf2f7;    
+}
+
+.data-table tbody tr:hover {
+   background-color: #f8fafc;
+}
+
+.btn-danger{
+   background-color: #fee2e2;
+   color: #ef4444;
+   border: none;
+   padding: 6px 12px;
+   border-radius: 6px;
+   cursor: pointer;
+   font-size: 12px;
+   transition: all 0.2 ease;
+
+}
+
+.btn-danger:hover{
+   background-color: #fecaca;
+}
+
+.text-center{
+   text-align: center;
+}
+

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Med Center - Painel Usuário Empresa</title>
+  <link rel="stylesheet" href="/front-and/css/login-usuario-empresa.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="conteiner-painel">
+    
+    <!-- Cabeçalho Superior Moderno -->
+    <header class="cabecalho-empresa">
+      <div class="logo-titulo">
+        <div class="icone-logo">
+          <i class="fa-solid fa-heart-pulse"></i>
+        </div>
+        <div class="texto-logo">
+          <span class="nome-empresa">MED CENTER</span>
+          <small>Portal Corporativo</small>
+        </div>
+      </div>
+      
+      <div class="titulo-central">
+        <h1>USUARIO EMPRESA MED CENTER</h1>
+      </div>
+
+      <div class="acoes-topo">
+        <div class="perfil-usuario">
+          <i class="fa-solid fa-user-shield"></i>
+        </div>
+        <button id="botao-sair" class="botao-sair" title="Sair do Sistema">
+          <i class="fa-solid fa-right-from-bracket"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Grade de Opções Estilo Dashboard Moderno -->
+    <main class="grade-opcoes">
+      
+      <!-- Cartão 1: Agendamento -->
+      <a href="agendamento.html" class="cartao-opcao cartao-agendamento">
+        <div class="conteudo-cartao">
+          <h2>AGENDAMENTO</h2>
+          <p>Gerenciamento de consultas e horários médicos</p>
+        </div>
+        <div class="ilustracao-cartao">
+          <i class="fa-solid fa-calendar-days"></i>
+          <i class="fa-solid fa-clock sub-icone"></i>
+        </div>
+      </a>
+
+      <!-- Cartão 2: Cadastrar Pacientes -->
+      <a href="cadastro-pacientes.html" class="cartao-opcao cartao-pacientes">
+        <div class="conteudo-cartao">
+          <h2>CADASTRAR PACIENTES</h2>
+          <p>Registro de pacientes com busca automática de CEP</p>
+        </div>
+        <div class="ilustracao-cartao">
+          <i class="fa-solid fa-user-injured"></i>
+          <i class="fa-solid fa-address-book sub-icone"></i>
+        </div>
+      </a>
+
+      <!-- Cartão 3: Cadastrar Médicos -->
+      <a href="cadastro-medicos.html" class="cartao-opcao cartao-medicos">
+        <div class="conteudo-cartao">
+          <h2>CADASTRAR MEDICOS</h2>
+          <p>Cadastro de profissionais, CRM e especialidades</p>
+        </div>
+        <div class="ilustracao-cartao">
+          <i class="fa-solid fa-user-doctor"></i>
+          <i class="fa-solid fa-stethoscope sub-icone"></i>
+        </div>
+      </a>
+
+      <!-- Cartão 4: Cadastrar Usuários -->
+      <a href="cadastro-sistema.html" id="link-cadastrar-usuarios" class="cartao-opcao cartao-usuarios">
+        <div class="conteudo-cartao">
+          <h2>CADASTRAR USUARIOS</h2>
+          <p>Gestão de acessos, colaboradores e permissões</p>
+        </div>
+        <div class="ilustracao-cartao">
+          <i class="fa-solid fa-users-gear"></i>
+          <i class="fa-solid fa-shield-halved sub-icone"></i>
+        </div>
+      </a>
+
+    </main>
+  </div>
+
+  <script src="/front-and/js/login-usuario-empresa.js"></script>
+</body>
+</html>

@@ -1,26 +1,23 @@
-import { v4 as uuidv4 } from 'uuid'
 
-type TMedicos = {
+
+export type TMedicos = {
     nome: string
     especialidade: string
+    crm:number
  }
 
 
 export default class Medicos {
-   readonly id: string
     nome: string
     especialidade: string
+    crm: number
 
     constructor(medicos: TMedicos){
-        this.id = this.gerarId()
         this.nome = medicos.nome
         this.especialidade =  medicos.especialidade
+        this.crm = medicos.crm
     }
 
-    private gerarId(): string{
-        return uuidv4()
-
-    }
 
 }
 

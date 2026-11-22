@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Med Center - Cadastro de Colaborador</title>
+  <link rel="stylesheet" href="/front-and/css/cadastro.sistema.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="conteiner-principal">
+    
+    <!-- Painel Lateral Decorativo -->
+    <div class="painel-lateral">
+      <div class="conteudo-lateral">
+        <div class="icone-logo">
+          <i class="fa-solid fa-heart-pulse"></i>
+        </div>
+        <h2>MED CENTER</h2>
+        <p>Gestão de acessos, colaboradores e profissionais de saúde com segurança e agilidade.</p>
+        <div class="badge-sistema">
+          <i class="fa-solid fa-shield-halved"></i> Portal Corporativo
+        </div>
+      </div>
+    </div>
+
+    <!-- Painel do Formulário -->
+    <div class="painel-formulario">
+      <div class="cabecalho-form">
+        <a href="cadastro-sistema.html" class="link-voltar" title="Voltar">
+          <i class="fa-solid fa-arrow-left"></i>
+        </a>
+        <h1>Cadastro de Colaborador</h1>
+      </div>
+
+      <form id="formulario-colaborador">
+        
+        <!-- Nome Completo -->
+        <div class="grupo-formulario">
+          <label for="nome">Nome Completo</label>
+          <div class="input-com-icone">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" id="nome" placeholder="Nome Completo" required>
+          </div>
+        </div>
+
+        <!-- matricula -->
+     <div class="grupo-formulario">
+          <label for="matricula">Matrícula (5 números)</label>
+        <div class="input-com-icone">
+               <i class="fa-solid fa-id-card"></i>
+               <input type="text" id="matricula" placeholder="Ex: 12345" maxlength="5" pattern="\d{5}" required>
+        </div>
+     </div>
+
+        <!-- E-mail de Acesso -->
+        <div class="grupo-formulario">
+          <label for="email">E-mail de Acesso</label>
+          <div class="input-com-icone">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="email" id="email" placeholder="E-mail de Acesso" required>
+          </div>
+        </div>
+
+        <!-- Senha Temporária -->
+        <div class="grupo-formulario">
+          <label for="senha">Senha Temporária</label>
+          <div class="input-com-icone">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="senha" placeholder="Senha Temporária" required>
+          </div>
+        </div>
+
+        <!-- Perfil de Acesso -->
+        <div class="grupo-formulario">
+          <label>Perfil de Acesso</label>
+          <div class="seletor-perfil">
+            <label class="cartao-perfil">
+              <input type="radio" name="perfil" value="medico" required>
+              <div class="conteudo-perfil">
+                <i class="fa-solid fa-user-doctor"></i>
+                <span>Médico</span>
+              </div>
+            </label>
+
+            <label class="cartao-perfil">
+              <input type="radio" name="perfil" value="colaborador" required>
+              <div class="conteudo-perfil">
+                <i class="fa-solid fa-user-tie"></i>
+                <span>Colaborador</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Botão de Ação -->
+        <button type="submit" id="btn-salvar" class="botao-acao">
+          Salvar Cadastro do Colaborador
+        </button>
+
+      </form>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="/front-and/js/cadastro-sistema.js"></script>
+</body>
+</html>

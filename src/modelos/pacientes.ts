@@ -1,37 +1,52 @@
-import {v4} from 'uuid'
-
 type TPacientes = {
     nome: string
     idade: number
     cpf: number
-    endereço: string
     telefone: number
+    email:string
+    cep:number
+    rua: string
+    bairro: string
+    casa: number
+    municipio: string
+    estado:string
+    nacionalidade:string
+    
 }
 
 export default class Pacientes{
-    readonly id: string
     nome: string
     idade: number
     cpf: number
-    endereço:string
     telefone: number
-
+    email:string
+    cep:number
+    rua: string
+    bairro: string
+    casa: number
+    municipio: string
+    estado:string
+    nacionalidade:string
+   
     constructor(pacientes: TPacientes){
 
-    this.id = this.gerarId()
     this.nome = pacientes.nome
     this.idade = pacientes.idade
     this.cpf = pacientes.cpf
-    this.endereço = pacientes.endereço
     this.telefone = pacientes.telefone
+    this.email = pacientes.email
+    this.rua = pacientes.rua
+    this.cep = pacientes.cep
+    this.bairro= pacientes.bairro
+    this.casa = pacientes.casa
+    this.municipio = pacientes.municipio
+    this.estado =  pacientes.estado
+    this.nacionalidade = pacientes.nacionalidade
 
 
     }
 
-    private gerarId(): string{
-        return v4()
-    }
-
+  
 }
 
 

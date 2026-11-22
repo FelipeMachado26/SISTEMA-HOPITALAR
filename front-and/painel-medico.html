@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel do Médico - Med Center</title>
+    <!-- Ajuste para "../css/style.css" se o HTML estiver dentro de "pages/" -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="Topbar">
+        <div class="logo">
+            <span>Med Center - Área Médica</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="cabecalho-painel">
+            <h2>Consultas Agendadas - Dr. Rodrigo Silva</h2>
+            <p>Data: <strong>17/08/2026</strong></p>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Paciente</th>
+                        <th>Horário</th>
+                        <th>Especialidade</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="tabela-consultas">
+                    <tr>
+                        <td class="nome-paciente">Claudio Alves Pereira</td>
+                        <td class="horario-consulta">08:30</td>
+                        <td>Cardiologia</td>
+                        <td><span class="badge-status confirmado">Confirmado</span></td>
+                    </tr>
+                    <tr>
+                        <td class="nome-paciente">Elizangela Bessa</td>
+                        <td class="horario-consulta">09:00</td>
+                        <td>Cardiologia</td>
+                        <td><span class="badge-status aguardando">Esperando confirmação</span></td>
+                    </tr>
+                    <tr>
+                        <td class="nome-paciente">Elizangela Bessa</td>
+                        <td class="horario-consulta">09:30</td>
+                        <td>Cardiologia</td>
+                        <td><span class="badge-status cancelado">Cancelado</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- Se tiver um JS para buscar da API, coloque aqui -->
+    <!-- <script src="./js/painel-medico.js"></script> -->
+</body>
+</html>
