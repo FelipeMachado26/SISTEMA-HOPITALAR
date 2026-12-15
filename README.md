@@ -18,7 +18,7 @@ Projeto de sistema para ambiente hospitalar, desenvolvido com back-end em Node.j
 
 - `src/` — código-fonte do back-end
 - `front-and/` — interface web (HTML, CSS e JavaScript)
-- `docker-compose.yaml` — configuração dos serviços com Docker
+- `docker-compose.yml` — configuração dos serviços com Docker
 - `tsconfig.json` — configuração do TypeScript
 
 ## Como rodar
